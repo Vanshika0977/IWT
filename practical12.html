@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Profile</title>
+
+  <style>
+    /* Element selectors */
+    body {
+      margin: 0;
+      padding: 2rem;
+      background: #f1f5f9;
+      color: #25324a;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    h1 {
+      color: #153e75;
+    }
+
+    /* Class selectors */
+    .profile {
+      max-width: 620px;
+      margin: auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 16px;
+    }
+
+    .badge {
+      padding: 0.25rem 0.7rem;
+      border-radius: 20px;
+      background: #e0f2fe;
+      color: #075985;
+    }
+
+    /* ID selector */
+    #student-name {
+      margin-bottom: 0.2rem;
+    }
+
+    /* Attribute selector */
+    a[href^="mailto:"] {
+      color: #075985;
+      text-decoration: none;
+    }
+
+    /* Combined selector */
+    .profile h2 {
+      margin-top: 1.5rem;
+      color: #475569;
+      font-size: 1.05rem;
+    }
+
+    /* Specificity: ID overrides class and element selectors */
+    p {
+      color: #526174;
+    }
+
+    .highlight {
+      color: #b45309;
+    }
+
+    #specificity-note {
+      color: #166534;
+    }
+
+    /* Text inherits font and base color from body */
+    .inherited {
+      border-left: 3px solid #94a3b8;
+      padding-left: 1rem;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="profile">
+    <span class="badge">STUDENT PROFILE</span>
+
+    <h1 id="student-name">Aarav Sharma</h1>
+    <p>Grade 10 · Science Club</p>
+
+    <h2>About</h2>
+    <p class="inherited">
+      I enjoy learning science, building small projects, and playing badminton.
+    </p>
+
+    <h2>Interests</h2>
+    <p class="highlight">Science · Reading · Badminton</p>
+
+    <h2>CSS Concepts</h2>
+    <p id="specificity-note" class="highlight">
+      This green text shows ID specificity: the ID selector overrides the class
+      and element selectors.
+    </p>
+    <p class="inherited">
+      This paragraph inherits its font and base text color from the body.
+    </p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:aarav@example.com">aarav@example.com</a></p>
+  </main>
+</body>
+</html>

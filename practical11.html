@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Styling Demo</title>
+
+  <style>
+    /* Internal CSS */
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      background: #f2f5f9;
+      color: #263238;
+      font: 16px/1.6 Arial, sans-serif;
+    }
+
+    .card {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 2rem;
+      background: white;
+      border-radius: 14px;
+    }
+
+    h1 {
+      color: #174ea6;
+      font-family: Georgia, serif;
+    }
+
+    h2 {
+      color: #34495e;
+    }
+
+    .tag {
+      color: #607d8b;
+      font-size: 0.75rem;
+      font-weight: bold;
+      letter-spacing: 0.12em;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+    }
+
+    code {
+      color: #9b245b;
+    }
+
+    footer {
+      margin-top: 1.5rem;
+      color: #607d8b;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <p class="tag">WEB DESIGN · CSS BASICS</p>
+    <h1>Three Ways to Style a Page</h1>
+    <p class="intro">
+      CSS controls how HTML looks. This page demonstrates CSS styling methods.
+    </p>
+
+    <h2>Aim</h2>
+    <p>
+      To style a webpage using selectors, colors, units, typography,
+      and basic text formatting.
+    </p>
+
+    <h2>CSS Methods</h2>
+    <ul>
+      <li><strong>External CSS:</strong> Styles are kept in a separate file.</li>
+      <li><strong>Internal CSS:</strong> Styles are written inside the <code>&lt;style&gt;</code> tag.</li>
+      <li><strong>Inline CSS:</strong> Styles are added directly to an HTML element.</li>
+    </ul>
+
+    <footer>
+      Selectors · Colors · Units · Typography · Text styling
+    </footer>
+  </main>
+</body>
+</html>

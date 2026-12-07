@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Computer Science Department</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1rem;
+      color: #203040;
+    }
+    header, footer {
+      background: #174a70;
+      color: white;
+      padding: 1rem;
+    }
+    nav {
+      background: #eaf2f8;
+      padding: 0.75rem;
+    }
+    nav a {
+      margin-right: 1rem;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 1.5rem;
+      padding: 1rem 0;
+    }
+    section, aside {
+      padding: 1rem;
+      border: 1px solid #ccd8e0;
+      border-radius: 8px;
+    }
+    @media (max-width: 640px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Computer Science Department</h1>
+    <p>Learn, create, and solve problems with technology.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#news">News</a>
+  </nav>
+
+  <main>
+    <div>
+      <section id="about">
+        <h2>About the Department</h2>
+        <p>Our department introduces students to programming, computer systems, and responsible technology design.</p>
+      </section>
+
+      <section id="programs">
+        <h2>Programs and Learning</h2>
+        <article>
+          <h3>Foundations of Computing</h3>
+          <p>Students explore algorithms, web development, and ways to work together on practical projects.</p>
+        </article>
+        <article id="news">
+          <h3>Department News</h3>
+          <p>The student technology club meets every Friday to share projects and learn from one another.</p>
+        </article>
+      </section>
+    </div>
+
+    <aside>
+      <h2>Quick Information</h2>
+      <p><strong>Office hours:</strong> Monday–Thursday, 10:00 a.m.–2:00 p.m.</p>
+      <p><strong>Location:</strong> Learning Center, Room 204</p>
+      <p><a href="mailto:cs-department@example.invalid">Contact the department</a></p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Computer Science Department</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #24324a; }
+    header, footer { background: #234; color: white; padding: 16px; }
+    nav a { color: white; margin-right: 16px; }
+    main { max-width: 700px; margin: auto; padding: 20px; }
+    section { padding: 12px 0; }
+    button { padding: 8px 14px; cursor: pointer; }
+    #message { color: green; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Student Portal</h1>
+    <nav aria-label="Main navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#courses">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="dashboard">
+      <h2>Welcome, Student</h2>
+      <p>View your courses and send a message to the college.</p>
+    </section>
+
+    <section id="courses">
+      <h2>My Courses</h2>
+      <ul><li>Web Design</li><li>Programming</li></ul>
+      <button type="button">View Courses</button>
+    </section>
+
+    <section id="contact">
+      <h2>Contact the College</h2>
+      <form onsubmit="event.preventDefault(); document.getElementById('message').textContent='Message submitted successfully.';">
+        <label for="email">Email:</label>
+        <input id="email" type="email" required>
+        <label for="query">Message:</label>
+        <textarea id="query" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="message" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

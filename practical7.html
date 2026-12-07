@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h2>Student Registration</h2>
+
+  <form>
+    Name:
+    <input type="text" name="name" required minlength="2" maxlength="30"
+           pattern="[A-Za-z ]+"><br><br>
+
+    Email:
+    <input type="email" name="email" required><br><br>
+
+    Password:
+    <input type="password" name="password" required minlength="8"
+           maxlength="20"><br><br>
+
+    Age:
+    <input type="number" name="age" min="16" max="60" required><br><br>
+
+    Phone:
+    <input type="tel" name="phone" pattern="[0-9]{10}"
+           title="Enter a 10-digit phone number" required><br><br>
+
+    Course:
+    <select name="course" required>
+      <option value="">Select a course</option>
+      <option value="cs">Computer Science</option>
+      <option value="business">Business</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Clear</button>
+  </form>
+</body>
+</html>

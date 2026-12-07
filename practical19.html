@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+
+  <!-- Bootstrap CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f4f7fb;
+    }
+
+    .portal-banner {
+      background-color: #e8f1ff;
+    }
+
+    .portal-banner img {
+      width: 100%;
+      height: 100%;
+      min-height: 220px;
+      object-fit: cover;
+    }
+
+    .portal-card {
+      height: 100%;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Responsive navigation bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Student Portal</a>
+
+      <!-- Menu button shown on smaller screens -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#portalNavigation"
+        aria-controls="portalNavigation"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation links -->
+      <div class="collapse navbar-collapse" id="portalNavigation">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#dashboard">
+              Dashboard
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#courses">Courses</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#assignments">Assignments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#announcements">Announcements</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <!-- Welcome banner with image -->
+    <section class="portal-banner rounded-3 overflow-hidden mb-4" id="dashboard">
+      <div class="row g-0 align-items-center">
+        <div class="col-12 col-md-7 p-4 p-lg-5">
+          <h1 class="display-6 fw-bold">Welcome to your portal</h1>
+          <p class="lead">
+            Check your courses, assignments, and the latest school updates.
+          </p>
+          <a class="btn btn-primary" href="#courses">View my courses</a>
+        </div>
+
+        <div class="col-12 col-md-5">
+          <img
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1000&q=80"
+            class="img-fluid"
+            alt="Students studying together around a table">
+        </div>
+      </div>
+    </section>
+
+    <!-- Search form -->
+    <section class="card mb-4" aria-labelledby="search-heading">
+      <div class="card-body">
+        <h2 class="h4 card-title" id="search-heading">Search the portal</h2>
+
+        <form action="#" method="get">
+          <div class="row g-2 align-items-end">
+            <div class="col-12 col-md-9">
+              <label for="portalSearch" class="form-label">
+                Search courses or assignments
+              </label>
+              <input
+                type="search"
+                class="form-control"
+                id="portalSearch"
+                name="search"
+                placeholder="For example, Biology">
+            </div>
+
+            <div class="col-12 col-md-3">
+              <button type="submit" class="btn btn-primary w-100">
+                Search
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Course cards -->
+    <section class="mb-4" id="courses" aria-labelledby="courses-heading">
+      <h2 class="h3 mb-3" id="courses-heading">My courses</h2>
+
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card portal-card">
+            <div class="card-body">
+              <span class="badge text-bg-primary mb-2">Science</span>
+              <h3 class="h5 card-title">Biology</h3>
+              <p class="card-text">
+                Explore living things, cells, and ecosystems.
+              </p>
+              <a href="#assignments" class="btn btn-outline-primary">
+                View course
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card portal-card">
+            <div class="card-body">
+              <span class="badge text-bg-success mb-2">Mathematics</span>
+              <h3 class="h5 card-title">Algebra</h3>
+              <p class="card-text">
+                Review equations, expressions, and problem-solving.
+              </p>
+              <a href="#assignments" class="btn btn-outline-primary">
+                View course
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <article class="card portal-card">
+            <div class="card-body">
+              <span class="badge text-bg-warning mb-2">English</span>
+              <h3 class="h5 card-title">English Literature</h3>
+              <p class="card-text">
+                Read stories, discuss ideas, and practice writing.
+              </p>
+              <a href="#assignments" class="btn btn-outline-primary">
+                View course
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assignments and announcements -->
+    <div class="row g-3">
+      <div class="col-12 col-lg-7" id="assignments">
+        <section class="card h-100" aria-labelledby="assignments-heading">
+          <div class="card-body">
+            <h2 class="h3 card-title" id="assignments-heading">
+              Upcoming assignments
+            </h2>
+
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item d-flex justify-content-between gap-3">
+                <span>Biology: Cell diagram</span>
+                <span class="badge text-bg-danger align-self-center">
+                  Due Friday
+                </span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between gap-3">
+                <span>Algebra: Practice worksheet</span>
+                <span class="badge text-bg-warning align-self-center">
+                  Due Monday
+                </span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between gap-3">
+                <span>English: Reading response</span>
+                <span class="badge text-bg-secondary align-self-center">
+                  Due next week
+                </span>
+              </li>
+            </ul>
+
+            <a href="#" class="btn btn-primary mt-3">See all assignments</a>
+          </div>
+        </section>
+      </div>
+
+      <div class="col-12 col-lg-5" id="announcements">
+        <section class="card h-100" aria-labelledby="announcements-heading">
+          <div class="card-body">
+            <h2 class="h3 card-title" id="announcements-heading">
+              Announcements
+            </h2>
+
+            <div class="alert alert-info" role="alert">
+              <strong>Library update:</strong>
+              The library will close at 4:00 PM this Thursday.
+            </div>
+
+            <div class="alert alert-success mb-0" role="alert">
+              <strong>Science club:</strong>
+              The next meeting is scheduled for Wednesday after school.
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">&copy; 2026 Student Portal</p>
+  </footer>
+
+  <!-- Bootstrap JavaScript bundle enables the responsive menu button -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

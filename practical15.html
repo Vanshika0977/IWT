@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Daily News</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      margin: 0;
+      font: 1rem Arial, sans-serif;
+    }
+
+    header {
+      padding: 3vh 5vw;
+      background: #183b65;
+      color: white;
+    }
+
+    main {
+      width: 90%;
+      max-width: 60rem;
+      margin: 2rem auto;
+    }
+
+    .articles {
+      display: flex;
+      gap: 1rem;
+    }
+
+    article {
+      flex: 1;
+      padding: 1rem;
+      background: #eee;
+      border-radius: 8px;
+    }
+
+    article img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    @media (max-width: 700px) {
+      .articles {
+        flex-direction: column;
+      }
+
+      header {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Daily News</h1>
+  </header>
+
+  <main class="articles">
+    <article>
+      <img
+        src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=800&q=80"
+        alt="World government building">
+      <h2>World</h2>
+      <p>Latest world news and updates.</p>
+    </article>
+
+    <article>
+      <img
+        src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+        alt="Technology circuit board">
+      <h2>Technology</h2>
+      <p>New ideas shaping our future.</p>
+    </article>
+
+    <article>
+      <img
+        src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+        alt="Athletes running on a track">
+      <h2>Sports</h2>
+      <p>Today's sports highlights.</p>
+    </article>
+  </main>
+</body>
+</html>
